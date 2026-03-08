@@ -1,7 +1,7 @@
 <template>
   <header class="h-auto border-b border-border dark:border-border-dark bg-card-bg dark:bg-card-dark shrink-0">
     <!-- Top Section -->
-    <div class="flex items-center justify-between px-4 md:px-6 h-16">
+    <div class="flex items-center justify-between px-6 md:px-8 h-[72px]">
       <!-- Mobile Menu Toggle -->
       <button
         class="lg:hidden p-2 rounded-lg text-text-secondary hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
@@ -13,12 +13,12 @@
       </button>
 
       <!-- Top Tabs (desktop) -->
-      <nav class="hidden md:flex items-center gap-1">
+      <nav class="hidden md:flex items-center gap-8">
         <button
           v-for="tab in topTabs"
           :key="tab"
           :class="[
-            'px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200',
+            'px-2 py-2.5 text-sm font-medium transition-all duration-200',
             activeTopTab === tab
               ? 'text-text-primary dark:text-text-dark-primary font-bold border-b-2 border-primary'
               : 'text-text-secondary dark:text-text-dark-secondary hover:text-text-primary dark:hover:text-text-dark-primary'
@@ -31,17 +31,6 @@
 
       <!-- Right Actions -->
       <div class="flex items-center gap-3">
-        <!-- Search -->
-        <div class="hidden sm:flex items-center relative">
-          <svg class="w-4 h-4 absolute left-3 text-text-secondary dark:text-text-dark-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-          </svg>
-          <input
-            type="text"
-            placeholder="Search..."
-            class="input-base pl-9 w-44 lg:w-56 text-sm"
-          />
-        </div>
 
         <!-- Dark Mode Toggle -->
         <button

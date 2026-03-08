@@ -10,7 +10,7 @@
     ]"
   >
     <!-- Brand -->
-    <div class="flex items-center gap-3 px-5 h-16 border-b border-border dark:border-border-dark shrink-0">
+    <div class="flex items-center gap-3 px-6 h-[72px] border-b border-border dark:border-border-dark shrink-0">
       <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center font-bold text-sm text-text-primary">
         ∞
       </div>
@@ -25,20 +25,20 @@
     </div>
 
     <!-- Menu Label -->
-    <div v-if="!collapsed || mobileOpen" class="px-5 pt-4 pb-2">
+    <div v-if="!collapsed || mobileOpen" class="px-6 pt-6 pb-4">
       <span class="text-xs font-semibold uppercase tracking-wider text-text-secondary dark:text-text-dark-secondary">
         Menu
       </span>
     </div>
 
     <!-- Navigation -->
-    <nav class="flex-1 overflow-y-auto px-3 py-2 space-y-1 scrollbar-thin">
+    <nav class="flex-1 overflow-y-auto px-5 py-4 scrollbar-thin" style="display: flex; flex-direction: column; gap: 0.75rem;">
       <router-link
         v-for="item in visibleNavItems"
         :key="item.path"
         :to="item.path"
         :class="[
-          'flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 group',
+          'flex items-center gap-4 px-5 py-4 rounded-xl text-sm font-medium transition-all duration-200 group',
           isActive(item.path)
             ? 'bg-primary text-text-primary shadow-sm'
             : 'text-text-secondary dark:text-text-dark-secondary hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-text-primary dark:hover:text-text-dark-primary'

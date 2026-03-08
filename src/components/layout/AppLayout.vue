@@ -1,5 +1,5 @@
 <template>
-  <div class="flex h-screen overflow-hidden">
+  <div class="flex h-screen overflow-hidden bg-surface dark:bg-surface-dark">
     <!-- Mobile Overlay -->
     <div
       v-if="mobileMenuOpen"
@@ -16,10 +16,10 @@
     />
 
     <!-- Main Content -->
-    <div class="flex-1 flex flex-col min-w-0 overflow-hidden">
+    <div class="flex-1 flex flex-col min-w-0 overflow-hidden lg:ml-3">
       <TheTopBar @toggleMobileMenu="mobileMenuOpen = !mobileMenuOpen" />
 
-      <main class="flex-1 overflow-y-auto p-3 md:p-5 scrollbar-thin">
+      <main class="flex-1 overflow-y-auto p-6 md:p-8 scrollbar-thin">
         <router-view v-slot="{ Component }">
           <transition name="fade" mode="out-in">
             <component :is="Component" />
